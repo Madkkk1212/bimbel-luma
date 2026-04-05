@@ -16,7 +16,6 @@ export const metadata: Metadata = {
   description: "Bimbel Luma membantu siswa SD, SMP, dan SMA mencapai target akademik dengan pengajaran terbaik dan kurikulum modern.",
   keywords: ["bimbel", "les privat", "SD", "SMP", "SMA", "belajar online", "kursus", "indonesia"],
   authors: [{ name: "Bimbel Luma Team" }],
-  viewport: "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0",
 };
 
 export const viewport: Viewport = {
