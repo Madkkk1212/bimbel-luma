@@ -1,0 +1,90 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.header {
+  margin-bottom: 48px;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4F8CFF;
+  font-weight: 600;
+  margin-bottom: 16px;
+  font-size: 14px;
+  background: none;
+  cursor: pointer;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 4px;
+}
+
+.header p {
+  color: var(--text-secondary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  padding-bottom: 120px; /* Space for sticky bar on mobile */
+}
+
+.stickyBar {
+  display: none;
+  position: fixed;
+  bottom: var(--bottom-nav-height);
+  left: 0;
+  width: 100%;
+  height: var(--sticky-bar-height);
+  background: white;
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+  z-index: 900;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.stickyVisible {
+  transform: translateY(0);
+}
+
+.stickyInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  height: 100%;
+}
+
+.countInfo {
+  font-size: 14px;
+}
+
+.countInfo strong {
+  color: #4F8CFF;
+}
+
+.desktopActions {
+  display: none;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+@media (max-width: 768px) {
+  .stickyBar {
+    display: block;
+  }
+}
+
+@media (min-width: 768px) {
+  .desktopActions {
+    display: flex;
+  }
+}
